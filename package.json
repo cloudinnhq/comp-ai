@@ -6,7 +6,7 @@
     "@azure/core-rest-pipeline": "^1.21.0",
     "@azure/core-tracing": "^1.2.0",
     "@azure/identity": "^4.10.0",
-    "@commitlint/cli": "^19.8.1",
+    "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^19.8.1",
     "@hookform/resolvers": "^5.1.1",
     "@number-flow/react": "^0.5.9",
