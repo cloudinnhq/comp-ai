@@ -64,6 +64,7 @@
     "check:env": "node scripts/check-unused-env.js",
     "clean": "git clean -xdf node_modules",
     "clean:workspaces": "turbo clean",
+    "db:reset": "supabase db reset",
     "deploy:trigger-prod": "npx trigger.dev@4.0.0 deploy",
     "deps:check": "syncpack list-mismatches",
     "deps:dedupe": "syncpack fix-mismatches && bun install",
@@ -72,9 +73,9 @@
     "deps:update": "syncpack update",
     "deps:upgrade": "syncpack update && bun install",
     "dev": "turbo dev --parallel",
-    "docker:clean": "bun run -F @comp/db docker:clean",
-    "docker:down": "bun run -F @comp/db docker:down",
-    "docker:up": "bun run -F @comp/db docker:up",
+    "docker:clean": "bun run -F @trycompai/db docker:clean",
+    "docker:down": "bun run -F @trycompai/db docker:down",
+    "docker:up": "bun run -F @trycompai/db docker:up",
     "format": "prettier --write .",
     "lint": "turbo lint && syncpack lint",
     "prepare": "husky",
@@ -91,7 +92,8 @@
     "packages/kv",
     "packages/tsconfig",
     "packages/ui",
-    "packages/utils"
+    "packages/utils",
+    "packages/db"
   ],
   "dependencies": {
     "@types/cheerio": "^1.0.0",
